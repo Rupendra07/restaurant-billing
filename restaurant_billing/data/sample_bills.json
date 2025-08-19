@@ -1,0 +1,155 @@
+[
+  {
+    "order_id": 1,
+    "mode": "DINE_IN",
+    "payment_method": "CASH",
+    "bill": {
+      "subtotal": 350.0,
+      "gst_total": 17.5,
+      "discount_pct": 0.0,
+      "discount_amount": 0.0,
+      "grand_total": 367.5
+    },
+    "items": [
+      {
+        "item_name": "Paneer Butter Masala",
+        "price": 220.0,
+        "gst": 0.05,
+        "qty": 1,
+        "line_subtotal": 220.0,
+        "line_gst": 11.0,
+        "line_total": 231.0
+      },
+      {
+        "item_name": "Tandoori Roti",
+        "price": 20.0,
+        "gst": 0.05,
+        "qty": 4,
+        "line_subtotal": 80.0,
+        "line_gst": 4.0,
+        "line_total": 84.0
+      },
+      {
+        "item_name": "Masala Chai",
+        "price": 25.0,
+        "gst": 0.05,
+        "qty": 2,
+        "line_subtotal": 50.0,
+        "line_gst": 2.5,
+        "line_total": 52.5
+      }
+    ]
+  },
+  {
+    "order_id": 2,
+    "mode": "TAKEAWAY",
+    "payment_method": "UPI",
+    "bill": {
+      "subtotal": 400.0,
+      "gst_total": 18.0,
+      "discount_pct": 10.0,
+      "discount_amount": 41.8,
+      "grand_total": 376.2
+    },
+    "items": [
+      {
+        "item_name": "Veg Biryani",
+        "price": 180.0,
+        "gst": 0.05,
+        "qty": 2,
+        "line_subtotal": 360.0,
+        "line_gst": 18.0,
+        "line_total": 378.0
+      },
+      {
+        "item_name": "Mineral Water",
+        "price": 20.0,
+        "gst": 0.0,
+        "qty": 2,
+        "line_subtotal": 40.0,
+        "line_gst": 0.0,
+        "line_total": 40.0
+      }
+    ]
+  },
+  {
+    "order_id": 3,
+    "mode": "DINE_IN",
+    "payment_method": "CARD",
+    "bill": {
+      "subtotal": 230.0,
+      "gst_total": 16.4,
+      "discount_pct": 0.0,
+      "discount_amount": 0.0,
+      "grand_total": 246.4
+    },
+    "items": [
+      {
+        "item_name": "Masala Dosa",
+        "price": 80.0,
+        "gst": 0.05,
+        "qty": 2,
+        "line_subtotal": 160.0,
+        "line_gst": 8.0,
+        "line_total": 168.0
+      },
+      {
+        "item_name": "Sweet Lassi",
+        "price": 70.0,
+        "gst": 0.12,
+        "qty": 1,
+        "line_subtotal": 70.0,
+        "line_gst": 8.4,
+        "line_total": 78.4
+      }
+    ]
+  },
+  {
+    "order_id": 4,
+    "mode": "DINE_IN",
+    "payment_method": "CASH",
+    "bill": {
+      "subtotal": 460.0,
+      "gst_total": 23.0,
+      "discount_pct": 5.0,
+      "discount_amount": 24.15,
+      "grand_total": 458.85
+    },
+    "items": [
+      {
+        "item_name": "Paneer Butter Masala",
+        "price": 220.0,
+        "gst": 0.05,
+        "qty": 1,
+        "line_subtotal": 220.0,
+        "line_gst": 11.0,
+        "line_total": 231.0
+      },
+      {
+        "item_name": "Veg Biryani",
+        "price": 180.0,
+        "gst": 0.05,
+        "qty": 1,
+        "line_subtotal": 180.0,
+        "line_gst": 9.0,
+        "line_total": 189.0
+      },
+      {
+        "item_name": "Tandoori Roti",
+        "price": 20.0,
+        "gst": 0.05,
+        "qty": 3,
+        "line_subtotal": 60.0,
+        "line_gst": 3.0,
+        "line_total": 63.0
+      }
+    ]
+  },
+  {
+    "order_id": null,
+    "mode": "TAKEAWAY",
+    "payment_method": "UPI",
+    "bill": null,
+    "items": []
+  }
+]

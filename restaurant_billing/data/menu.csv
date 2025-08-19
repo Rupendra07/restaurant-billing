@@ -1,0 +1,9 @@
+item_name,category,price,gst
+Masala Dosa,Main,80.0,0.05
+Paneer Butter Masala,Main,220.0,0.05
+Veg Biryani,Main,180.0,0.05
+Tandoori Roti,Bread,20.0,0.05
+Gulab Jamun,Dessert,60.0,0.05
+Mineral Water,Beverage,20.0,0.0
+Masala Chai,Beverage,25.0,0.05
+Sweet Lassi,Beverage,70.0,0.12
